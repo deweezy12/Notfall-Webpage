@@ -39,6 +39,8 @@ img { display: block; max-width: 100%; }
 .site-nav > a { position: relative; }
 .site-nav > a::after { position: absolute; right: 0; bottom: -.35rem; left: 0; height: 1px; background: currentColor; content: ""; transform: scaleX(0); transform-origin: right; transition: transform 250ms var(--ease); }
 .site-nav > a:hover::after { transform: scaleX(1); transform-origin: left; }
+.site-nav > a[aria-current="page"]::after { transform: scaleX(1); transform-origin: left; }
+.mobile-nav a[aria-current="page"] { font-style: italic; }
 .menu-button, .mobile-nav { display: none; }
 
 .hero { position: relative; display: flex; min-height: 100svh; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; padding: 9rem var(--side) clamp(2rem, 4vw, 4rem); color: #fff; background: var(--paper); text-align: center; isolation: isolate; }
