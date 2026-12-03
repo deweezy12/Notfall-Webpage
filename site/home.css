@@ -424,7 +424,7 @@ a.example-card:hover .example-card__media img, a.example-card:hover .example-car
 .web-care h2 { max-width: 55rem; margin: 0 auto; padding-top: 0; border: 0; font: 300 clamp(1.15rem, 2vw, 2rem)/1.35 var(--display); letter-spacing: -.035em; text-align: center; text-wrap: balance; }
 .web-care h2 strong { font-weight: 500; }
 .web-build-ending .web-care { color: var(--ink); }
-.web-build-ending .site-footer { color: var(--paper); background-color: #32302d; background-image: linear-gradient(to bottom, #ece8dc 0%, rgba(236,232,220,.72) 28%, rgba(236,232,220,0) 100%), url("/website-building-footer.avif"); background-position: center top, center top; background-size: 100% clamp(5rem, 10vw, 9rem), cover; background-repeat: no-repeat; }
+.web-build-ending .site-footer { color: var(--paper); background-color: #32302d; background-image: linear-gradient(to bottom, #ece8dc 0%, rgba(236,232,220,.72) 28%, rgba(236,232,220,0) 100%), url("/grain.png"), radial-gradient(ellipse 130% 145% at 50% 100%, #07060b 0%, #07060b 17%, #0a0709 22%, #110b08 28%, #1a1108 33%, #24190d 37%, #37291a 41%, #4d4031 45%, #6d6353 50%, #928b7c 55%, #b9b4a4 60%, #d8d4c5 65%, #efebdc 72%, #f3f0e1 80%); background-blend-mode: normal, overlay, normal; background-position: center top, 0 0, center top; background-size: 100% clamp(5rem, 10vw, 9rem), 200px 200px, 100% max(46vw, 100%); background-repeat: no-repeat, repeat, no-repeat; }
 
 .reveal { opacity: 0; transform: translateY(2rem); transition: opacity 900ms var(--ease), transform 900ms var(--ease); }
 .reveal.is-visible { opacity: 1; transform: none; }
@@ -507,7 +507,7 @@ a.example-card:hover .example-card__media img, a.example-card:hover .example-car
   .web-pricing { padding-bottom: 3rem; }
   .web-care { padding: 0 16px 7rem; }
   .web-care h2 { font-size: 1.15rem; line-height: 1.4; }
-  .web-build-ending .site-footer { background-size: 100% 5rem, cover; }
+  .web-build-ending .site-footer { background-size: 100% 5rem, 200px 200px, 100% max(46vw, 100%); }
 }
 
 @media (max-width: 380px) {
