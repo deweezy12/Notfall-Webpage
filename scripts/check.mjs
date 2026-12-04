@@ -25,6 +25,7 @@ const requiredFiles = [
   "website-building-custom.avif",
   "website-building-footer.avif",
   "social-media-hero.avif",
+  "social-media-hero.svg",
   "grain.png",
   "website-building/page.js",
   "assets/wanzleben-DxA7B9Ty.js",
