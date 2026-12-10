@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1784 527" preserveAspectRatio="xMidYMin slice">
+<rect width="1784" height="527" fill="#f5f2e3"/>
+<defs>
+<filter id="b0" x="-900" y="-900" width="3584" height="2327" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="240.1 238.5"/></filter>
+<filter id="b1" x="-900" y="-900" width="3584" height="2327" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="48.7 48.4"/></filter>
+<filter id="b2" x="-900" y="-900" width="3584" height="2327" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="42.0 41.7"/></filter>
+<filter id="b3" x="-900" y="-900" width="3584" height="2327" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="25.0 24.8"/></filter>
+<filter id="b4" x="-900" y="-900" width="3584" height="2327" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="53.8 53.5"/></filter>
+<linearGradient id="e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5f2e3" stop-opacity="0"/><stop offset="1" stop-color="#f5f2e3"/></linearGradient></defs>
+<ellipse cx="875.2" cy="-240.3" rx="1312.1" ry="987.7" fill="#f5f2e3" filter="url(#b0)"/>
+<ellipse cx="875.2" cy="-240.3" rx="927.4" ry="603.0" fill="#f3f2e2" filter="url(#b1)"/>
+<ellipse cx="875.2" cy="-240.3" rx="848.3" ry="523.9" fill="#725870" filter="url(#b2)"/>
+<ellipse cx="875.2" cy="-240.3" rx="766.6" ry="442.2" fill="#54325d" filter="url(#b3)"/>
+<ellipse cx="875.2" cy="-240.3" rx="731.4" ry="407.1" fill="#271405" filter="url(#b4)"/>
+<rect y="367" width="1784" height="160" fill="url(#e)"/></svg>

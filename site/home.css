@@ -44,7 +44,7 @@ img { display: block; max-width: 100%; }
 .menu-button, .mobile-nav { display: none; }
 
 .hero { position: relative; display: flex; min-height: 100svh; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; padding: 9rem var(--side) clamp(2rem, 4vw, 4rem); color: #fff; background: var(--paper); text-align: center; isolation: isolate; }
-.hero::before { position: absolute; inset: 0; z-index: -3; background: var(--paper) url("/hero-background.avif") center calc(100% + 54vh) / auto 160% no-repeat; content: ""; }
+.hero::before { position: absolute; inset: 0; z-index: -3; background: url("/grain.png") 0 0 / 200px 200px, url("/grain.png") 0 0 / 200px 200px, url("/hero-background.svg") center calc(100% + 54vh) / auto 160% no-repeat, var(--paper); background-blend-mode: overlay, overlay, normal, normal; content: ""; }
 .hero::after { position: absolute; inset: 0; z-index: -2; background: linear-gradient(to bottom, rgba(0,0,0,.28), transparent 32%); content: ""; pointer-events: none; }
 .hero-orbit { display: none; }
 .hero-orbit-one { top: -30vw; left: -20vw; animation: field-pulse 1.2s var(--ease) .7s both; }
@@ -454,7 +454,7 @@ a.example-card:hover .example-card__media img, a.example-card:hover .example-car
   .site-header.menu-active, .site-header.is-scrolled.menu-active { border-color: transparent; color: var(--paper); background: transparent; backdrop-filter: none; }
   .site-header.menu-active .wordmark { visibility: hidden; }
   .hero { min-height: 100svh; align-items: center; justify-content: center; padding: 6rem var(--side) 3rem; text-align: center; }
-  .hero::before { background-position: center calc(100% + 54svh); background-size: auto 160%; }
+  .hero::before { background-position: 0 0, 0 0, center calc(100% + 54svh), 0 0; background-size: 200px 200px, 200px 200px, auto 160%, auto; }
   .hero::after { background: linear-gradient(to bottom, rgba(0,0,0,.3), transparent 36%); }
   .hero-title { width: 100%; font-size: clamp(3.15rem, 15.5vw, 5.7rem); line-height: .9; }
   .hero-title::after { width: 120%; aspect-ratio: 1.7 / 1; }

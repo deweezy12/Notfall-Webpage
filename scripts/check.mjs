@@ -20,6 +20,7 @@ const requiredFiles = [
   "home.css",
   "home.js",
   "hero-background.avif",
+  "hero-background.svg",
   "website-building-hero.avif",
   "website-building-business.avif",
   "website-building-custom.avif",
