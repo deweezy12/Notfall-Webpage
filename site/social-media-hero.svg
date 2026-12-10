@@ -7,9 +7,9 @@
 <filter id="b3" x="-600" y="-600" width="3392" height="2063" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="58.3 134.1"/></filter>
 <filter id="b4" x="-600" y="-600" width="3392" height="2063" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="25.0 57.5"/></filter>
 <linearGradient id="e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5f2e3" stop-opacity="0"/><stop offset="1" stop-color="#f5f2e3"/></linearGradient></defs>
-<ellipse cx="1096" cy="-7.5" rx="929.5" ry="652.4" fill="#fffff2" filter="url(#b0)"/>
-<ellipse cx="1096" cy="-7.5" rx="867.9" ry="590.8" fill="#005805" filter="url(#b1)"/>
-<ellipse cx="1096" cy="-7.5" rx="882.8" ry="605.7" fill="#c6e8fe" filter="url(#b2)"/>
-<ellipse cx="1096" cy="-7.5" rx="870.6" ry="593.5" fill="#09060c" filter="url(#b3)"/>
-<ellipse cx="1096" cy="-7.5" rx="498.0" ry="220.9" fill="#07060b" filter="url(#b4)"/>
+<ellipse cx="1096" cy="-7.5" rx="1208.4" ry="652.4" fill="#fffff2" filter="url(#b0)"/>
+<ellipse cx="1096" cy="-7.5" rx="1128.3" ry="590.8" fill="#005805" filter="url(#b1)"/>
+<ellipse cx="1096" cy="-7.5" rx="1147.6" ry="605.7" fill="#c6e8fe" filter="url(#b2)"/>
+<ellipse cx="1096" cy="-7.5" rx="1131.8" ry="593.5" fill="#09060c" filter="url(#b3)"/>
+<ellipse cx="1096" cy="-7.5" rx="647.4" ry="220.9" fill="#07060b" filter="url(#b4)"/>
 <rect y="703" width="2192" height="160" fill="url(#e)"/></svg>
